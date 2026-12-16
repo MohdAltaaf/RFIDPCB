@@ -1,0 +1,111 @@
+(footprint "kn28_swtch"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U5"
+		(at -12.4968 3.5292 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9a422487-a47a-4dcc-9426-11148c7b15bc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "~"
+		(at -12.4968 5.0292 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "fa28b3e9-38b5-441b-901e-c23a616100d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f310c98f-54e2-4b5a-a75f-e6e5fce51969")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c00f246a-98f1-44c3-abe5-c2f2cb07d40b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "READER_ckt_2.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -16.2948 -5.6896)
+		(end 16.2052 6.2104)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "0bd82fe6-5c58-4bed-998d-f314f9280719")
+	)
+	(fp_rect
+		(start -8.8392 -5.696)
+		(end 8.9608 6.204)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "42e70971-e14a-4e42-a150-94ff443f1707")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -12.4968 6.5292 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "573647a7-a8af-44c8-a85b-7240de7519fc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 11.8364 0.2032)
+		(size 4 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "d8c6fdc8-398e-4f53-9989-8747c7cdbeb7")
+	)
+	(pad "2" smd roundrect
+		(at -12.1412 0.0508)
+		(size 4 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "ba22c662-8176-41dc-b3a9-7650ed338a24")
+	)
+	(embedded_fonts no)
+)
