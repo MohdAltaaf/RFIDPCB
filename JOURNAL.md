@@ -25,3 +25,9 @@ but they all were solved then i just cutted the pcb and yeaa its done!
 <img width="1146" height="732" alt="Screenshot 2026-12-16 205119" src="https://github.com/user-attachments/assets/4af5859b-68e1-481e-b199-e48066cbdca3" />
 <img width="1202" height="805" alt="Screenshot 2026-12-16 205100" src="https://github.com/user-attachments/assets/263abf11-fd0f-4a61-8188-6dad797d97ff" />
 
+## 18th December, 2026: 3 hours
+So i added two LED indicators to the PCB one red and one green, the purpose being that it should be red on standby and turn green if the correct RFID tag is tapped, 
+so it's like a keycard machine from hitman, 
+<img width="688" height="720" alt="Screenshot 2026-12-18 221201" src="https://github.com/user-attachments/assets/e5c7217a-4089-447e-bf54-6e8f970039cf" />
+added two resistors for each LED.
+Also increased all the track widths to 0.4 mm to lower resistance . 
